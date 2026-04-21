@@ -1,0 +1,14 @@
+# Compiled class files
+out/
+
+# Parking log (runtime-generated)
+parking_log.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.class
+
+# MySQL connector jar (add manually to classpath)
+*.jar
